@@ -1,6 +1,6 @@
 Welcome to the inhabitent wiki!
 # Functional Requirements:
-unchecked # [checkbox:unchecked] Contain a static homepage, styled appropriately (front-page.php)
+* [ ] Contain a static homepage, styled appropriately (front-page.php)
 * Contain a static “About” page that uses the “Inhabitent Blocks” plugin to add a custom hero header block to the page, styled appropriately (custom page template)
 * Contain a static “Find Us” page with an embeded Google Map and functioning contact form, styled appropriately (page.php)
 * Contain a “Journal” page assigned as the blog post index, styled appropriately (home.php)
